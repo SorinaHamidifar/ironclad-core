@@ -1,5 +1,5 @@
 # ==================================
-# Project: Robust Coding Foundation future proj
+# Project: Robust Coding Foundation future 
 # Description:
 # A robust foundation for coding experiments and future projects.
 # Focus: Reliable, Scalable, Well-Structured code 
