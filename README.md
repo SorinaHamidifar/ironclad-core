@@ -1,5 +1,5 @@
 # ==================================
-# Project: Robust Coding Foundation Well-Structu
+# Project: Robust Coding Foundation Well-Stru
 # Description:
 # A robust foundation for coding experiments and future projects.
 # Focus: Reliable, Scalable, Well-Structured code 
